@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="voltly_primary">#C75B65</color>
+    <color name="voltly_secondary">#EAA0A7</color>
+    <color name="voltly_light_pink">#F7D5D8</color>
+    <color name="voltly_background">#FFF0EE</color>
+    <color name="voltly_dark">#7C4149</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="voltly_sage">#78967C</color>
+    <color name="voltly_blue">#748DA6</color>
+</resources>

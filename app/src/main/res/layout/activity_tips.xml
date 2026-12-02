@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/voltly_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/voltly_primary"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Energy Saving Tips"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Small changes, smarter energy usage."
+                android:textSize="14sp"
+                android:textColor="@color/white"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="01  Use Your Air Conditioner Wisely"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="20dp"
+                android:background="@drawable/rounded_card"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp"
+                android:text="Set a comfortable, moderate temperature and use a fan when practical. Clean air conditioner filters regularly."
+                android:textSize="14sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="02  Switch to LED Lighting"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="20dp"
+                android:background="@drawable/rounded_card"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp"
+                android:text="Replace incandescent bulbs with energy-efficient LED bulbs to reduce electricity consumption."
+                android:textSize="14sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="03  Unplug Unused Devices"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="20dp"
+                android:background="@drawable/rounded_card"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp"
+                android:text="Switch off unused electronics and unplug devices that consume standby power when it is safe to do so."
+                android:textSize="14sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="04  Make Use of Natural Daylight"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="20dp"
+                android:background="@drawable/rounded_card"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp"
+                android:text="Open curtains during the day and switch off unnecessary lights."
+                android:textSize="14sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="05  Wash Full Loads"
+                android:textStyle="bold"
+                android:textSize="17sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="20dp"
+                android:background="@drawable/rounded_card"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp"
+                android:text="Use appropriately sized laundry loads and energy-saving washing machine settings whenever available."
+                android:textSize="14sp"
+                android:textColor="@color/voltly_dark"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/voltly_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Bill"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@color/voltly_primary"
+            android:padding="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="20dp"
+            android:padding="20dp"
+            android:background="@drawable/rounded_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update Electricity Bill"
+                android:textColor="@color/voltly_dark"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month"
+                android:textColor="@color/voltly_dark"
+                android:textStyle="bold"/>
+
+            <Spinner
+                android:id="@+id/editSpinnerMonth"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Electricity Usage (kWh)"
+                android:textColor="@color/voltly_dark"
+                android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/editUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter units (1 - 1000)"
+                android:inputType="number"
+                android:singleLine="true"
+                android:backgroundTint="@color/voltly_primary"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rebate Percentage"
+                android:textColor="@color/voltly_dark"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/editRebateValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/voltly_primary"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <SeekBar
+                android:id="@+id/editSeekBarRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="5"
+                android:progressTint="@color/voltly_primary"
+                android:thumbTint="@color/voltly_primary"/>
+
+            <Button
+                android:id="@+id/btnUpdateBill"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:text="Update Bill"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/voltly_primary"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
