@@ -13,7 +13,7 @@ public class AboutActivity extends AppCompatActivity {
     private TextView textGithub;
 
     // Add your repository URL after uploading to GitHub.
-    private static final String GITHUB_URL = "";
+    private static final String GITHUB_URL = "https://github.com/adeenajamal/Voltly";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
